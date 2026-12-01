@@ -1,0 +1,15 @@
+html, body, [class*="contextmenu_ContextMenu_"], [class*="menu_MenuWrapper_"] {
+  border-radius: 0px !important;
+  overflow: hidden !important;
+}
+
+html::after {
+  content: "" !important;
+  position: fixed !important;
+  inset: 0 !important;
+  border: none !important;
+  box-shadow: inset 0 0 0 1px #000000, inset 0 0 0 2px rgba(155, 175, 200, 0.28) !important;
+  pointer-events: none !important;
+  z-index: 9999999 !important;
+  box-sizing: border-box !important;
+}

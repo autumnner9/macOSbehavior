@@ -1,0 +1,128 @@
+html, body, .TitleBar, .title-area {
+  border-radius: 0 !important;
+  overflow: hidden;
+}
+
+html::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  box-shadow: inset 0 0 0 1px #000, inset 0 0 0 2px rgba(155, 175, 200, 0.28);
+  pointer-events: none;
+  z-index: 9999999;
+}
+
+.TitleBar > div:first-child,
+.TitleBar > div:first-child > div:first-child {
+  padding-left: 0 !important;
+}
+
+.TitleBar [class*="RootMenu"] {
+  pointer-events: none;
+  margin-left: 82px !important;
+}
+
+.TitleBar [class*="RootMenu"] > * {
+  margin-left: 0 !important;
+  opacity: 0;
+  pointer-events: auto;
+  -webkit-app-region: no-drag;
+  transition: opacity 0.15s ease;
+}
+
+.TitleBar [class*="RootMenu"] > *:hover {
+  opacity: 1;
+}
+
+.WindowControls,
+.title-bar-actions.window-controls {
+  position: fixed !important;
+  top: 5px !important;
+  left: 14px !important;
+  right: auto !important;
+  height: 28px !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 8px;
+  z-index: 99999;
+  pointer-events: none;
+  -webkit-app-region: no-drag;
+}
+
+.window-controls .windowControlButton,
+.WindowControls .windowControlButton {
+  position: relative;
+  box-sizing: border-box;
+  width: 13px !important;
+  height: 13px !important;
+  min-width: 13px !important;
+  min-height: 13px !important;
+  border-radius: 50% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  pointer-events: auto;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
+}
+
+.window-controls .windowControlButton svg,
+.WindowControls .windowControlButton svg,
+.title-area-icon-inner {
+  display: none !important;
+}
+
+.window-controls .windowControlButton::after,
+.WindowControls .windowControlButton::after {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: 900 11px/0 Arial, sans-serif;
+  padding-bottom: 1px;
+  opacity: 0;
+  transition: opacity 0.1s ease;
+  pointer-events: none;
+}
+
+.window-controls:hover .windowControlButton::after,
+.WindowControls:hover .windowControlButton::after {
+  opacity: 1;
+}
+
+.window-controls .closeButton,
+.WindowControls .closeButton {
+  order: 1 !important;
+  background-color: #ff5f56 !important;
+  border: 1px solid #e0443e !important;
+}
+.window-controls .closeButton::after,
+.WindowControls .closeButton::after { content: "×"; color: #4d0000; }
+
+.window-controls .minimizeButton,
+.WindowControls .minimizeButton {
+  order: 2 !important;
+  background-color: #ffbd2e !important;
+  border: 1px solid #dea123 !important;
+}
+.window-controls .minimizeButton::after,
+.WindowControls .minimizeButton::after { content: "−"; color: #5c3c00; }
+
+.window-controls .maximizeButton,
+.window-controls .restoreButton,
+.WindowControls .maximizeButton,
+.WindowControls .restoreButton {
+  order: 3 !important;
+  background-color: #27c93f !important;
+  border: 1px solid #1aab29 !important;
+}
+.window-controls .maximizeButton::after,
+.window-controls .restoreButton::after,
+.WindowControls .maximizeButton::after,
+.WindowControls .restoreButton::after { content: "+"; color: #003d08; }
+
+html.window-unfocused .window-controls:not(:hover) .windowControlButton,
+html.window-unfocused .WindowControls:not(:hover) .windowControlButton {
+  background-color: #d6d8db !important;
+  border: 1px solid #b8bcc0 !important;
+}

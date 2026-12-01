@@ -1,0 +1,37 @@
+{
+  "name": "macOSbehavior",
+  "author": "autumnner9",
+  "description": "macOS traffic lights, window frame styling, and header layout for Steam.",
+  "version": "1.0.0",
+  "UseDefaultPatches": true,
+  "github": {
+    "owner": "autumnner9",
+    "repo_name": "macOSbehaviour"
+  },
+  "Steam": {
+    "Patches": [
+      {
+        "MatchRegexString": ".*",
+        "TargetCss": "libraryroot.custom.css",
+        "TargetJs": "libraryroot.custom.js"
+      }
+    ]
+  },
+  "Friends": {
+    "Patches": [
+      {
+        "MatchRegexString": ".*",
+        "TargetCss": "friends.custom.css",
+        "TargetJs": "friends.custom.js"
+      }
+    ]
+  },
+  "Popups": {
+    "Patches": [
+      {
+        "MatchRegexString": ".*",
+        "TargetCss": "popups.custom.css"
+      }
+    ]
+  }
+}
