@@ -1,8 +1,10 @@
 {
-  "name": "macOSbehavior",
+  "name": "macOS Window Behavior",
   "author": "autumnner9",
   "description": "macOS traffic lights, window frame styling, and header layout for Steam.",
   "version": "1.0.0",
+  "header_image": "https://githubusercontent.com",
+  "splash_image": "https://githubusercontent.com",
   "UseDefaultPatches": true,
   "github": {
     "owner": "autumnner9",
